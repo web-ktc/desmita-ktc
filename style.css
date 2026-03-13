@@ -1,0 +1,50 @@
+body{
+    background:#cfd4df;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align:center;
+}
+
+.container{
+    margin-top:50px;
+}
+
+.profile{
+    width:220px;
+    height:280px;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+h1{
+    font-size:45px;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+.job{
+    font-size:24px;
+    color:#444;
+}
+
+.menu a{
+    display:block;
+    font-size:28px;
+    margin:15px;
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:#555;
+}
+
+footer{
+    margin-top:40px;
+    font-size:18px;
+}
+
+.back{
+    text-decoration:none;
+    font-size:20px;
+}
